@@ -1,5 +1,5 @@
 """
-Problem: Alphabet Rangoli (HackerRank)
+Problem: It was a hacker rank question
 Given an integer N, print an alphabet rangoli of size N using lowercase letters
 separated by '-' and padded with '-' so the center is 'a' and the boundary is N-th letter.
 """
