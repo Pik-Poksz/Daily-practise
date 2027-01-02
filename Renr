@@ -1,0 +1,74 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPW6TgaxY42KoaS9tCbmiIf",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Pik-Poksz/Daily-practise/blob/main/Renr\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "## Inputs we need from the user\n",
+        "# Total rent\n",
+        "# Total amount spent on night snacks\n",
+        "# Electricity units spent\n",
+        "# Charge per unit\n",
+        "# Persons living in the house\n",
+        "##Output\n",
+        "# Total amount i have to pay is\n",
+        "rent = int(input(\"Enter hostel/flat rent=\"))\n",
+        "food = int(input(\"Enter the amount of food ordered = \"))\n",
+        "electricity_spend = int(input(\"Enter the total electricity spend = \"))\n",
+        "charge_per_unit = int(input(\"Enter the charge per unit=\"))\n",
+        "persons = int(input(\"Enter the number of people living in house/flat=\"))\n",
+        "\n",
+        "total_bill= electricity_spend * charge_per_unit\n",
+        "output = (rent + food + total_bill)//persons\n",
+        "print(\"Each person will pay\",output)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ZAnYzS67oCus",
+        "outputId": "49bc482f-d077-43af-c3c3-20dbd737bed8"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter hostel/flat rent=20000\n",
+            "Enter the amount of food ordered = 5000\n",
+            "Enter the total electricity spend = 200\n",
+            "Enter the charge per unit=10\n",
+            "Enter the number of people living in house/flat=4\n",
+            "Each person will pay 6750\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
